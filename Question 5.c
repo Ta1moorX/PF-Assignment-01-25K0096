@@ -17,6 +17,11 @@ int main() {
         else if (num == 8) c8++;
         else if (num == 9) c9++;
     }
+    else {
+         printf("\nLoop Ended\n");
+         return 0;
+    }
+    
 
     printf("\nNumber   Occurrences\n");
     printf("0   %d\n", c0);
